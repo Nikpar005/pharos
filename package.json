@@ -27,7 +27,7 @@
     "@capawesome/capacitor-torch": "^8.0.2",
     "@protomaps/basemaps": "^5.7.2",
     "idb-keyval": "^6.3.0",
-    "maplibre-gl": "^6.19.0",
+    "maplibre-gl": "^6.21.0",
     "pmtiles": "^4.5.0",
     "preact": "^10.29.8",
     "uqr": "^0.1.3"
