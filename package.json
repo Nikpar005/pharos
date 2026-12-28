@@ -24,7 +24,7 @@
   },
   "dependencies": {
     "@capacitor/core": "^8.6.2",
-    "@capawesome/capacitor-torch": "^8.0.2",
+    "@capawesome/capacitor-torch": "^9.0.0",
     "@protomaps/basemaps": "^5.7.2",
     "idb-keyval": "^6.3.0",
     "maplibre-gl": "^6.19.0",
